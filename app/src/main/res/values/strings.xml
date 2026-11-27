@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Trabajo</string>
+    <string name="Partida">Partida</string>
+    <string name="imagen_campeon">imagen campeon</string>
+    <string name="compartir">compartir</string>
+    <string name="atras">Atras</string>
+    <string name="editar">Editar</string>
+    <string name="fecha">Fecha : %1$s</string>
+    <string name="score">score: %1$s</string>
+    <string name="notas">Notas</string>
+    <string name="fotos">Fotos</string>
+    <string name="agrandar_imagen">Agrandar imagen</string>
+    <string name="foto_en_grande">Foto en grande</string>
+    <string name="nombre_campe_n">Nombre campeón</string>
+    <string name="lolmaster">LOLMASTER</string>
+    <string name="men">Menú</string>
+    <string name="contrase_a">Contraseña</string>
+    <string name="etiqueta">etiqueta</string>
+    <string name="crear_cuenta">Crear cuenta</string>
+    <string name="nombre">nombre</string>
+    <string name="apellido">apellido</string>
+    <string name="correo">correo</string>
+    <string name="registrarse">registrarse</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="foto_grande">Foto grande</string>
+</resources>
